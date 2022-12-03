@@ -75,7 +75,7 @@ color="red")
 **inputSettings**函数可以导入Bilogger设置，dir传入文件的路径。 如果尝试读取失败，则会发出警告
 >bl.inputSettings(dir="./settings/BiloggerSettings.json")
 
-##附带的小工具
+## 附带的小工具
 
 **endl**函数名来源于C++库iostream中cout的用法，表示换行，调用后会输出转义字符\n 
 > bl.endl()
